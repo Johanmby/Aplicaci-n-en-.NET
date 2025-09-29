@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ParcialCorte.Tematica"
+             Title="Tematica">
+
+    <!-- Tab 1: Introducción -->
+  <ContentPage Title="📖 Introducción" 
+             IconImageSource="book.png"
+             BackgroundColor="#F8F9FA">
+    <ScrollView>
+            <VerticalStackLayout Padding="15" Spacing="5">
+
+                <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                    <VerticalStackLayout Spacing="15">
+                        <Label Text="🚀 Desarrollo de Aplicaciones Móviles" 
+                           FontSize="24" 
+                           FontAttributes="Bold" 
+                           TextColor="#2C3E50"
+                           HorizontalOptions="Center"/>
+
+                        <Label Text="El desarrollo de aplicaciones móviles es una disciplina en constante evolución que combina creatividad, tecnología y experiencia de usuario para crear soluciones digitales que transforman la forma en que interactuamos con nuestros dispositivos." 
+                           FontSize="16" 
+                           TextColor="#34495E"
+                           LineBreakMode="WordWrap"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Carousel de imágenes (1) -->
+                <Frame BackgroundColor="White" 
+                CornerRadius="15" 
+                HasShadow="True"
+                Padding="20">
+                    <VerticalStackLayout Spacing="15">
+                        <Label Text="📱 Tecnologías Principales"
+                        FontSize="18" 
+                        FontAttributes="Bold" 
+                        TextColor="#2C3E50"/>
+
+                        <CarouselView ItemsSource="{Binding Imagenes}"
+                      IndicatorView="indicator"
+                      HeightRequest="200"
+                      Loop="True">
+                            <CarouselView.ItemTemplate>
+                                <DataTemplate>
+                                    <VerticalStackLayout HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+                                        <Image Source="{Binding Imagen}"
+                               WidthRequest="180"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                                        <Label Text="{Binding Titulo}"
+                               FontSize="14"
+                               TextColor="#2C3E50"
+                               HorizontalOptions="Center"/>
+                                    </VerticalStackLayout>
+                                </DataTemplate>
+                            </CarouselView.ItemTemplate>
+                        </CarouselView>
+
+                        <!-- Indicador -->
+                        <IndicatorView x:Name="indicator"
+                       IndicatorColor="LightGray"
+                       SelectedIndicatorColor="DarkBlue"
+                       HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+<!-- Tab 2: Profundización -->
+<ContentPage Title="🔍 Profundización" 
+             IconImageSource="search.png"
+             BackgroundColor="#F8F9FA">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="🏗️ Arquitectura de Aplicaciones Móviles" 
+                           FontSize="20" 
+                           FontAttributes="Bold" 
+                           TextColor="#2C3E50"/>
+                    
+                    <Label Text="Las aplicaciones móviles modernas siguen patrones arquitectónicos específicos que garantizan escalabilidad, mantenibilidad y rendimiento óptimo." 
+                           FontSize="16" 
+                           TextColor="#34495E"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="📱 Tipos de Desarrollo" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#2C3E50"/>
+                    
+                    <Label Text="🔸 Nativo: Desarrollo específico para cada plataforma (iOS/Android)" 
+                           FontSize="16" 
+                           TextColor="#34495E"/>
+                    <Label Text="🔸 Híbrido: Una base de código para múltiples plataformas" 
+                           FontSize="16" 
+                           TextColor="#34495E"/>
+                    <Label Text="🔸 Cross-platform: Frameworks como .NET MAUI, Flutter, React Native" 
+                           FontSize="16" 
+                           TextColor="#34495E"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="⚡ Consideraciones de Rendimiento" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#2C3E50"/>
+                    
+                    <Label Text="• Gestión eficiente de memoria" 
+                           FontSize="16" 
+                           TextColor="#34495E"/>
+                    <Label Text="• Optimización de batería" 
+                           FontSize="16" 
+                           TextColor="#34495E"/>
+                    <Label Text="• Manejo de conectividad intermitente" 
+                           FontSize="16" 
+                           TextColor="#34495E"/>
+                    <Label Text="• Carga asíncrona de datos" 
+                           FontSize="16" 
+                           TextColor="#34495E"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="🔒 Seguridad y Privacidad" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#2C3E50"/>
+                    
+                    <Label Text="La seguridad en aplicaciones móviles es crucial, incluyendo autenticación segura, cifrado de datos, y cumplimiento con regulaciones como GDPR." 
+                           FontSize="16" 
+                           TextColor="#34495E"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+<!-- Tab 3: Destacados -->
+<ContentPage Title="⭐ Destacados" 
+             IconImageSource="star.png"
+             BackgroundColor="#F8F9FA">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                        <Image Source="tecnologias.jpg"
+                               WidthRequest="1000"
+                               HeightRequest="110"/> <!-- Imagen del frame -->
+                    
+                        <Label Text="🌟 Ejemplos Destacados" 
+                           FontSize="20" 
+                           FontAttributes="Bold" 
+                           TextColor="#2C3E50"/>
+                    
+                    <Label Text="Aplicaciones que han marcado hitos en el desarrollo móvil:" 
+                           FontSize="16" 
+                           TextColor="#34495E"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                        <Image Source="ig.jpg"
+                               WidthRequest="1000"
+                               HeightRequest="110"/> <!-- Imagen del frame -->
+                    
+                        <Label Text="📱 Instagram" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#E1306C"/>
+                    
+                    <Label Text="Revolucionó el compartir fotos con su interfaz intuitiva y filtros innovadores. Ejemplo perfecto de UX centrada en el usuario." 
+                           FontSize="16" 
+                           TextColor="#34495E"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                        <Image Source="uber.jpg"
+                               WidthRequest="1000"
+                               HeightRequest="110"/> <!-- Imagen del frame -->
+                       
+                        <Label Text="🚗 Uber" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#000000"/>
+                    
+                    <Label Text="Transformó la industria del transporte con su modelo de negocio innovador y aplicación que conecta conductores y pasajeros en tiempo real." 
+                           FontSize="16" 
+                           TextColor="#34495E"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                        <Image Source="whats.jpg"
+                               WidthRequest="1000"
+                               HeightRequest="110"/> <!-- Imagen del frame -->
+                        
+                        <Label Text="💬 WhatsApp" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#25D366"/>
+                    
+                    <Label Text="Demostró cómo una aplicación simple pero efectiva puede cambiar la forma en que nos comunicamos globalmente." 
+                           FontSize="16" 
+                           TextColor="#34495E"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20">
+                <VerticalStackLayout Spacing="15">
+                        <Image Source="spotify.jpg"
+                               WidthRequest="1000"
+                               HeightRequest="110"/> <!-- Imagen del frame -->
+                      
+                        <Label Text="🎵 Spotify" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#1DB954"/>
+                    
+                    <Label Text="Revolucionó la industria musical con streaming personalizado y algoritmos de recomendación avanzados." 
+                           FontSize="16" 
+                           TextColor="#34495E"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+    
+    
+</TabbedPage>

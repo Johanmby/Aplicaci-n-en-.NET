@@ -1,0 +1,97 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = true
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-android
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ParcialCorte
+build_property.ProjectDir = C:\Users\johan\source\repos\ParcialCorte\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/johan/source/repos/ParcialCorte/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Calculadora.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Calculadora.xaml
+build_metadata.AdditionalFiles.TargetPath = Calculadora.xaml
+build_metadata.AdditionalFiles.RelativePath = Calculadora.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/CommonPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.CommonPage.xaml
+build_metadata.AdditionalFiles.TargetPath = CommonPage.xaml
+build_metadata.AdditionalFiles.RelativePath = CommonPage.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Detalle.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Detalle.xaml
+build_metadata.AdditionalFiles.TargetPath = Detalle.xaml
+build_metadata.AdditionalFiles.RelativePath = Detalle.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Maestro.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Maestro.xaml
+build_metadata.AdditionalFiles.TargetPath = Maestro.xaml
+build_metadata.AdditionalFiles.RelativePath = Maestro.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Materiales.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Materiales.xaml
+build_metadata.AdditionalFiles.TargetPath = Materiales.xaml
+build_metadata.AdditionalFiles.RelativePath = Materiales.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Paguemos.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Paguemos.xaml
+build_metadata.AdditionalFiles.TargetPath = Paguemos.xaml
+build_metadata.AdditionalFiles.RelativePath = Paguemos.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Principal.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Principal.xaml
+build_metadata.AdditionalFiles.TargetPath = Principal.xaml
+build_metadata.AdditionalFiles.RelativePath = Principal.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/johan/source/repos/ParcialCorte/Tematica.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ParcialCorte.Tematica.xaml
+build_metadata.AdditionalFiles.TargetPath = Tematica.xaml
+build_metadata.AdditionalFiles.RelativePath = Tematica.xaml

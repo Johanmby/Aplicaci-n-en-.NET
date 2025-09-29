@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+    
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ParcialCorte.Detalle"
+             Title="Detalles"
+             BackgroundColor="White">
+            
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+            <Frame BackgroundColor="#2E3440" CornerRadius="18" Padding="20">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Parcial Móvil" FontSize="26" FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="Modulos funcionales" TextColor="#D8DEE9"/>
+                    <Label Text="• Mi Calculadora: operaciones básicas" TextColor="#EBCB8B"/>
+                    <Label Text="• Paguemos: propina y división de cuenta" TextColor="#A3BE8C"/>
+                    <Label Text="• Mi Temática: pestañas informativas" TextColor="#88C0D0"/>
+                    <Label Text="• Mis Materiales: formulario + lista filtrable" TextColor="#BF616A"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="#2E3440" CornerRadius="16" Padding="18">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="¿Cómo navegar?" FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="Usa el menú lateral para abrir cada módulo. El contenido se muestra en este panel (Detail)." TextColor="#D8DEE9"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="#2E3440"  CornerRadius="16" Padding="18" >
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Integrantes" FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="• Johan Manuel Benitez Yaruro" TextColor="#EBCB8B"/>
+                    <Label Text="• Ramiro Ernesto Molina Acosta" TextColor="#A3BE8C"/>
+                    <Label Text="• Humberto Javier Ramos Figueroa" TextColor="#88C0D0"/>
+                </VerticalStackLayout>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

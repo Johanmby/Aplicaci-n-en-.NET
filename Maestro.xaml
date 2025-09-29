@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ParcialCorte.Maestro"
+             Title="Maestro">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18" BackgroundColor="#2E3440">
+            <Frame BackgroundColor="#3B4252" CornerRadius="16" Padding="16">
+                <HorizontalStackLayout Spacing="12">
+                    <VerticalStackLayout>
+                        <Label Text="Menú Principal" FontSize="22" FontAttributes="Bold" TextColor="White"/>
+                        <Label Text="Selecciona una sección" FontSize="14" TextColor="#D8DEE9"/>
+                    </VerticalStackLayout>
+                </HorizontalStackLayout>
+            </Frame>
+
+            <Grid ColumnDefinitions="*" RowDefinitions="Auto,Auto,Auto,Auto"  RowSpacing="5">
+                <Frame Grid.Row="0" Grid.Column="1" BackgroundColor="#4C566A" CornerRadius="14" Padding="16">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="🧮 Mi Calculadora" TextColor="White" FontAttributes="Bold"/>
+                        <Button Text="Abrir" BackgroundColor="#88C0D0" TextColor="#2E3440" CornerRadius="10" Clicked="OnNavegarCalculadora"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="1" BackgroundColor="#4C566A" CornerRadius="14" Padding="16">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="💰 Paguemos" TextColor="White" FontAttributes="Bold"/>
+                        <Button Text="Abrir" BackgroundColor="#A3BE8C" TextColor="#2E3440" CornerRadius="10" Clicked="OnNavegarPaguemos"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="2" Grid.Column="1" BackgroundColor="#4C566A" CornerRadius="14" Padding="16">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="📚 Mi Temática" TextColor="White" FontAttributes="Bold"/>
+                        <Button Text="Abrir" BackgroundColor="#EBCB8B" TextColor="#2E3440" CornerRadius="10" Clicked="OnNavegarTematica"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="3" Grid.Column="1" BackgroundColor="#4C566A" CornerRadius="14" Padding="16">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="📦 Mis Materiales" TextColor="White" FontAttributes="Bold"/>
+                        <Button Text="Abrir" BackgroundColor="#BF616A" TextColor="White" CornerRadius="10" Clicked="OnNavegarMateriales"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

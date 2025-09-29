@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ParcialCorte.Materiales"
+             Title="Materiales">
+   
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Formulario Section -->
+        <Frame Grid.Row="0" 
+               BackgroundColor="White" 
+               CornerRadius="15" 
+               HasShadow="True"
+               Margin="20,20,20,10"
+               Padding="20">
+            <VerticalStackLayout Spacing="10">
+
+                <Label Text="📦 Formulario de Materiales" 
+                       FontSize="20" 
+                       FontAttributes="Bold" 
+                       TextColor="#2C3E50"
+                       HorizontalOptions="Center"/>
+
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Tipo de Material -->
+                    <Label Grid.Row="0" Grid.Column="0" 
+                           Text="Tipo:" 
+                           FontSize="16" 
+                           FontAttributes="Bold"
+                           TextColor="#34495E"
+                           VerticalOptions="Center"
+                           Margin="0,0,10,0"/>
+                    <Entry Grid.Row="0" Grid.Column="1" 
+                           x:Name="TipoEntry" 
+                           Placeholder="Ej: Áridos, Cemento, etc." 
+                           FontSize="16"
+                           BackgroundColor="#F8F9FA"/>
+
+                    <!-- Nombre del Material -->
+                    <Label Grid.Row="1" Grid.Column="0" 
+                           Text="Nombre:" 
+                           FontSize="16" 
+                           FontAttributes="Bold"
+                           TextColor="#34495E"
+                           VerticalOptions="Center"
+                           Margin="0,10,10,0"/>
+                    <Entry Grid.Row="1" Grid.Column="1" 
+                           x:Name="NombreEntry" 
+                           Placeholder="Ej: Espuerta de Grava" 
+                           FontSize="16"
+                           BackgroundColor="#F8F9FA"
+                           Margin="0,10,0,0"/>
+
+                    <!-- Unidades -->
+                    <Label Grid.Row="2" Grid.Column="0" 
+                           Text="Unidades:" 
+                           FontSize="16" 
+                           FontAttributes="Bold"
+                           TextColor="#34495E"
+                           VerticalOptions="Center"
+                           Margin="0,10,10,0"/>
+                    <Entry Grid.Row="2" Grid.Column="1" 
+                           x:Name="UnidadesEntry" 
+                           Placeholder="5" 
+                           Keyboard="Numeric"
+                           FontSize="16"
+                           BackgroundColor="#F8F9FA"
+                           Margin="0,10,0,0"/>
+
+                    <!-- Botón Añadir -->
+                    <Button Grid.Row="3" Grid.Column="0" 
+                            Grid.ColumnSpan="2"
+                            Text="➕ AÑADIR MATERIAL" 
+                            BackgroundColor="#27AE60" 
+                            TextColor="White" 
+                            FontSize="16" 
+                            FontAttributes="Bold"
+                            CornerRadius="10"
+                            Margin="0,15,0,0"
+                            Clicked="OnAñadirMaterialClicked"/>
+                </Grid>
+            </VerticalStackLayout>
+        </Frame>
+
+        <!-- Lista Section -->
+        <Frame Grid.Row="1" 
+               BackgroundColor="White" 
+               CornerRadius="15" 
+               HasShadow="True"
+               Margin="20,10,20,20"
+               Padding="25">
+            <ScrollView>
+                <VerticalStackLayout Spacing="10">
+
+                <Label Text="📋 Materiales" 
+                       FontSize="20" 
+                       FontAttributes="Bold" 
+                       TextColor="#2C3E50"
+                       HorizontalOptions="Center"/>
+
+                <!-- SearchBar -->
+                <SearchBar x:Name="MaterialSearchBar" 
+                           Placeholder="Buscar por nombre..." 
+                           FontSize="15"
+                           BackgroundColor="#F8F9FA"
+                           TextChanged="OnSearchTextChanged"/>
+
+                <!-- Lista de Materiales -->
+                
+                <CollectionView x:Name="MaterialesCollectionView" 
+                                ItemsSource="{Binding MaterialesFiltrados}"
+                                SelectionMode="None"
+                                BackgroundColor="Transparent">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame BackgroundColor="#F8F9FA" 
+                                   CornerRadius="10" 
+                                   Margin="0,3"
+                                   Padding="10">
+                                <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="Auto"/>
+                                    </Grid.RowDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Label Grid.Row="0" Grid.Column="0" 
+                                           Text="{Binding Tipo}" 
+                                           FontSize="15" 
+                                           FontAttributes="Bold"
+                                           TextColor="#E74C3C"/>
+                                    <Label Grid.Row="1" Grid.Column="0" 
+                                           Text="{Binding Nombre}" 
+                                           FontSize="16" 
+                                           FontAttributes="Bold"
+                                           TextColor="#2C3E50"/>
+                                    <Label Grid.Row="2" Grid.Column="0" 
+                                           Text="{Binding Unidades, StringFormat='Unidades: {0}'}" 
+                                           FontSize="14" 
+                                           TextColor="#7F8C8D"/>
+
+                                    <Button Grid.Row="0" Grid.Column="1" 
+                                            Grid.RowSpan="3"
+                                            Text="🗑️" 
+                                            BackgroundColor="#E74C3C" 
+                                            TextColor="White" 
+                                            FontSize="10"
+                                            CornerRadius="20"
+                                            WidthRequest="40"
+                                            HeightRequest="40"
+                                            Clicked="OnEliminarMaterialClicked"
+                                            CommandParameter="{Binding .}"/>
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <!-- Mensaje cuando no hay materiales -->
+                <Label x:Name="SinMaterialesLabel" 
+                       Text="📦 No hay materiales agregados aún" 
+                       FontSize="16" 
+                       TextColor="#95A5A6"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       IsVisible="True"/>
+
+            </VerticalStackLayout>
+          </ScrollView>
+        </Frame>
+    </Grid>
+    
+</ContentPage>
